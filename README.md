@@ -11,6 +11,7 @@
 |_Annotated Research Paper Immplementations_||[labml.ai](https://github.com/labmlai/annotated_deep_learning_paper_implementations?tab=readme-ov-file)|||
 | _An Introduction to Neural Implicit Representations with Use Cases_ || [medium](https://medium.com/@nathaliemariehager/an-introduction-to-neural-implicit-representations-with-use-cases-ad331ca12907) | | Implicit Representation |
 | **Behavior-Aware Anthropometric Scene Generation for Human-Usable 3D Layouts** |2026| [arXiv](https://arxiv.org/pdf/2603.02662) |  | Anthropometry |
+| **Diffusion Models are Evolutionary Algorithms** |2025| [arXiv](https://arxiv.org/pdf/2410.02543) | [📄](https://github.com/Zhangyanbo/diffusion-evolution) | Diffusion · Evolution Strategy|
 | **GenVDM: Generating Vector Displacement Maps From a Single Image** |2025| [arXiv](https://www.arxiv.org/pdf/2503.00605) | [📄](https://github.com/yyuezhi/GenVDM/) | Vector Displacement Map |
 | **LayoutVLM: Differentiable Optimization of 3D Layout via Vision-Language Models** |2025| [arXiv](https://arxiv.org/pdf/2412.02193) |  | Differentiable Optimization |
 | **Chat2Layout: Interactive 3D Furniture Layout with a Multimodal LLM** |2024| [arXiv](https://arxiv.org/pdf/2407.21333) |  | LLM |
