@@ -14,6 +14,7 @@
 | **Diffusion Models are Evolutionary Algorithms** |2025| [arXiv](https://arxiv.org/pdf/2410.02543) | [📄](https://github.com/Zhangyanbo/diffusion-evolution) | Diffusion · Evolution Strategy|
 | **GenVDM: Generating Vector Displacement Maps From a Single Image** |2025| [arXiv](https://www.arxiv.org/pdf/2503.00605) | [📄](https://github.com/yyuezhi/GenVDM/) | Vector Displacement Map |
 | **LayoutVLM: Differentiable Optimization of 3D Layout via Vision-Language Models** |2025| [arXiv](https://arxiv.org/pdf/2412.02193) |  | Differentiable Optimization |
+| **SceneCraft: An LLM Agent for Synthesizing 3D Scene as Blender Code** |2024| [arXiv](https://arxiv.org/pdf/2403.01248) |  | LLM · Open-Objective Optimization |
 | **Chat2Layout: Interactive 3D Furniture Layout with a Multimodal LLM** |2024| [arXiv](https://arxiv.org/pdf/2407.21333) |  | LLM |
 | **MeshAnything: Artist-Created Mesh Generation with Autoregressive Transformers** |2024| [arXiv](https://arxiv.org/abs/2406.10163) | [📄](https://github.com/buaacyw/MeshAnything) | Transformer |
 | **Free-form Floor Plan Design using Differentiable Voronoi Diagram** |2024| [paper](https://www.dropbox.com/scl/fi/culi7j1v14r9ax98rfmd6/2024_pg24_floorplan.pdf?rlkey=s5xwncuybrtsj5vyphhn61u0h&e=3&dl=0) | [📄](https://github.com/nobuyuki83/floor_plan) | Differentiable Voronoi |
