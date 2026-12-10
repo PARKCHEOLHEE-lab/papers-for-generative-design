@@ -1,5 +1,3 @@
-A collection of papers, articles, and code for generative design giving design inspiration.
-
 | title | year | paper | code |
 |:------|:----:|:-----:|:----:|
 | **Behavior-Aware Anthropometric Scene Generation for Human-Usable 3D Layouts**<br><sub>keywords: Anthropometry</sub> | 2026 | [![arXiv][arxiv]](https://arxiv.org/pdf/2603.02662) |  |
