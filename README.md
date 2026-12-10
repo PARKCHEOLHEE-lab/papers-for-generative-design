@@ -4,9 +4,6 @@
 
 A collection of papers, articles, and code for generative design giving design inspiration.
 
-[![Last commit](https://img.shields.io/github/last-commit/PARKCHEOLHEE-lab/papers-for-generative-design?style=flat-square&color=6e40c9)](https://github.com/PARKCHEOLHEE-lab/papers-for-generative-design/commits/main)
-[![Stars](https://img.shields.io/github/stars/PARKCHEOLHEE-lab/papers-for-generative-design?style=flat-square&color=6e40c9)](https://github.com/PARKCHEOLHEE-lab/papers-for-generative-design/stargazers)
-
 </div>
 
 <br>
