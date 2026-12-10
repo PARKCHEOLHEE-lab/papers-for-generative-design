@@ -1,14 +1,4 @@
-<div align="center">
-
-# Papers for Generative Design
-
 A collection of papers, articles, and code for generative design giving design inspiration.
-
-</div>
-
-<br>
-
-### Papers
 
 | title | year | paper | code |
 |:------|:----:|:-----:|:----:|
