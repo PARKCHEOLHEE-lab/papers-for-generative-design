@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📐 Papers for Generative Design
+# Papers for Generative Design
 
 A collection of papers, articles, and code for generative design giving design inspiration.
 
@@ -8,7 +8,7 @@ A collection of papers, articles, and code for generative design giving design i
 
 <br>
 
-## 📚 Papers
+## Papers
 
 | title | year | paper | code |
 |:------|:----:|:-----:|:----:|
@@ -51,7 +51,7 @@ A collection of papers, articles, and code for generative design giving design i
 | **Generative Adversarial Networks**<br><sub>GAN</sub> | 2014 | [![arXiv][arxiv]](https://arxiv.org/abs/1406.2661) | [![GitHub][github]](https://github.com/eriklindernoren/PyTorch-GAN) |
 | **Auto-Encoding Variational Bayes**<br><sub>VAE</sub> | 2013 | [![arXiv][arxiv]](https://arxiv.org/abs/1312.6114) | [![GitHub][github]](https://github.com/AntixK/PyTorch-VAE) |
 
-<p align="right"><a href="#-papers-for-generative-design">⬆ back to top</a></p>
+<p align="right"><a href="#papers-for-generative-design">back to top</a></p>
 
 <!-- Badges -->
 [arxiv]: https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white
