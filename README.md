@@ -8,7 +8,7 @@ A collection of papers, articles, and code for generative design giving design i
 
 <br>
 
-## Papers
+### Papers
 
 | title | year | paper | code |
 |:------|:----:|:-----:|:----:|
