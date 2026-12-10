@@ -11,16 +11,6 @@ A collection of papers, articles, and code for generative design giving design i
 
 <br>
 
-## 🧭 Resources
-
-| title | link |
-|:------|:----:|
-| _Computer Vision and Pattern Recognition_ | [![arXiv][arxiv]](https://arxiv.org/list/cs.CV/recent) |
-| _Annotated Research Paper Implementations_ | [![GitHub][github]](https://github.com/labmlai/annotated_deep_learning_paper_implementations?tab=readme-ov-file) |
-| _An Introduction to Neural Implicit Representations with Use Cases_<br>`Implicit Representation` | [![Medium][medium]](https://medium.com/@nathaliemariehager/an-introduction-to-neural-implicit-representations-with-use-cases-ad331ca12907) |
-
-<br>
-
 ## 📚 Papers
 
 | title | year | paper | code |
@@ -72,7 +62,5 @@ A collection of papers, articles, and code for generative design giving design i
 [paper]: https://img.shields.io/badge/paper-555555?style=flat-square&logo=readthedocs&logoColor=white
 [sciencedirect]: https://img.shields.io/badge/ScienceDirect-E9711C?style=flat-square&logo=elsevier&logoColor=white
 [researchgate]: https://img.shields.io/badge/ResearchGate-00CCBB?style=flat-square&logo=researchgate&logoColor=white
-[medium]: https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white
-
 <!-- Links -->
 [WFC-Graph]: https://www.researchgate.net/publication/336086804_Automatic_Generation_of_Game_Content_using_a_Graph-based_Wave_Function_Collapse_Algorithm
